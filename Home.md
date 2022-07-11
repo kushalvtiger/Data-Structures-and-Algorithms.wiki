@@ -6,17 +6,24 @@
 * O(big O) is the upper bound (Standard).
 * Ω(Omega) is the lower bound.
 * Θ(Theta) is the tight bound when O == Ω. 
-### Data Structure Quick Reference 
-| Data Structure| Get  | Find | Put | Del |
-| ------------- |:----:| ----:|----:|----:|
-| Array      |  |  |  |  |
-| |  |  |  |  |
-| |  |  |  |  |
-| |  |  |  |  |
-| |  |  |  |  |
-| |  |  |  |  |
-| |  |  |  |  |
-| |  |  |  |  |
+### Algorithms and Data Structure Quick Reference 
+| Data Structure|Space | Get  | Find | Put | Del |
+| ------------- |:----:|:----:| ----:|----:|----:|
+| Array         | n    |  1   |   n  |  n  |  n  |
+| Stack         | n    |  n   |   n  |  1  |  1  |
+| Queue         | n    |  n   |   n  |  1  |  1  |
+| S Linked List | n    |  n   |   n  |  1  |  1  |
+| D Linked List | n    |  n   |   n  |  1  |  1  |
+| Hash Table    | n    |  1   |   1  |  1  |  1  |
+| Heaps         | n    |     |     |    |    |
+| Tries         | n    |     |     |    |    |
+| Graphs        | n    |     |     |    |    |
+| Binary Search | n    |log n |log n |log n|log n|
+| DFS           | n    |
+| BFS           | n    |   
+| Merge Sort    | n    | n log n |
+| Quick Sort    |log n | n log n |
+| Bubble Sort   | 1    | n ^ 2   |
 
 ### Workflows
 * **Listen**: Pay attention to details and discuss inputs, output, and assumptions. 
