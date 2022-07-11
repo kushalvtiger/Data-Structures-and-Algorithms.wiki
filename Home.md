@@ -1,10 +1,23 @@
 # Welcome to the Data-Structures-and-Algorithms wiki!
 
-## Techinques
-### O(1) < O(log n)< O(n)<O(n log n)<O(n^2)< O(2^n) <O(n!)
+## Techniques
+### Complexity
+* O(1) < O(log n)< O(n)<O(n log n)<O(n^2)< O(2^n) <O(n!)
 * O(big O) is the upper bound (Standard).
 * Ω(Omega) is the lower bound.
 * Θ(Theta) is the tight bound when O == Ω. 
+### Data Structure Quick Reference 
+| Data Structure| Get  | Find | Put | Del |
+| ------------- |:----:| ----:|----:|----:|
+| Array      |  |  |  |  |
+| |  |  |  |  |
+| |  |  |  |  |
+| |  |  |  |  |
+| |  |  |  |  |
+| |  |  |  |  |
+| |  |  |  |  |
+| |  |  |  |  |
+
 ### Workflows
 * **Listen**: Pay attention to details and discuss inputs, output, and assumptions. 
 * **Example**: Draw an example and discuss edge cases ( Simple example and others with edge cases).
