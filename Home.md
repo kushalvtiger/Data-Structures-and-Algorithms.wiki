@@ -9,7 +9,7 @@
 ### Algorithms and Data Structure Quick Reference 
 | Data Structure|Space | Get  | Find | Put | Del |
 | ------------- |:----:|:----:| ----:|----:|----:|
-| Array         | n    |  1   |   n  |  n  |  n  |
+| Array         | n    |  1   |   n  | n/1 | n/1 |
 | Stack         | n    |  n   |   n  |  1  |  1  |
 | Queue         | n    |  n   |   n  |  1  |  1  |
 | S Linked List | n    |  n   |   n  |  1  |  1  |
@@ -56,7 +56,23 @@
 
 ## Data Structures
 ### Arrays
+* A linear collection of data values that are accessible at numbered indices, starting at 0. 
+* They are of two types dynamic(python, js, and ArrayList in Java) and static(Array of fixed length).
+* Dynamic array implementation is amortized to achieve constant time insertion at the end. Resizing factor varies but it is 2 in Java. 
+* Efficient for constant time look up at given index and beginning and at the end.
+* Constant time removal can also be achieved by swapping the element with the last element and removing it.  
 ### Strings
+* Strings are generally stored as an array of integers mapping each character to its ASCII value.
+* String concatenation is O(n^2) operation as a new String is built by copying over the old string and adding a new string. Use StringBuilder. 
+* In most languages Strings are immutable.   
+* Casting a character to int will give its ASCII value. And these values can be subtracted or added to create a limited array of characters for counting and manipulation. 
+  - int asciiA = 'A';
+  - int[] lowerCaseLetters = new int[26]; lowerCaseLetter[char* -'a']++; // Results in char - 97 (a) which will be the location of char.
+  - There are a total of 128 characters that can constitute a String.
+  - Notable ones
+    - A-Z (65-90)
+    - a-z (97-122)
+    - 0-1 (48-57) 
 ### Linked Lists
 ### Stacks
 ### Queues
