@@ -93,6 +93,25 @@
     - a-z (97-122)
     - 0-1 (48-57) 
 ### Linked Lists
+* Concept of Nodes and Pointers
+* Traversing
+  - Edge Cases: Empty List, Cycle, Single Node, Two Pointer Technique (Palindrome or Circles), Head, Tail, Merge, Split, Runners 
+  - ```
+     def iterative_traversal(head):
+     current = head
+     while current:
+        print(current.value)
+        current = current.next
+  - ```
+     def recursive_traversal(node):
+     if node is None:
+        return
+     print(node.value)
+     recursive_traversal(node.next)
+* Operations
+  - Insertion, Deletion, Reversing, Cycling, Doubly Linked List
+
+
 ### Stacks
 ### Queues
 ### Trees
