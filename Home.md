@@ -31,16 +31,16 @@
 * **Brute-Force**: State a brute force algorithm and discuss its big O.
 * **Optimization**: Walk through the entire thought process (Most Important Step)
   - Look for unused information
-  - See if there are any hidden patterns that can be leveraged. 
+  - See if any hidden patterns can be leveraged. 
   - See if you can break it and then fix it. 
   - Some Standard Techniques
     - Check for Bottlenecks, Unnecessary Work, and Duplicated Work.  
     - Approach it naturally rather than technically.  
     - Build on base case.
     - Simplify and generalize.
-  - Handle incorrect direction by taking a step back and listening to hints and building on that is key. 
+  - Handle incorrect directions by stepping back and listening to hints; building on that is key. 
   - Brainstorm Data Structures
-  - Discuss Time Vs Space Complexity
+  - Discuss Time Vs. Space Complexity
   - Achieve the Best Conceivable Runtime
 * **Implement**: Second Most Important Step
   - Correctness
@@ -49,14 +49,34 @@
   - Modular
   - Maintainable and Readable. 
   - Validation and Error Handling
-* **Testing**: Start with Happy Path and address Edge Cases one by one.  
+* **Testing**: Start with Happy Path and address Edge Cases individually.  
 
   
 
 
 ## Data Structures
+### Binary and Bit Manipulation
+* Primitive Types and Binary
+| Primitives    |2^n    | Signed         | Values                    |
+| ------------- |:-----:|:--------------:| -------------------------:|
+| Char          | 2^4   | -2^3 to -2^3   |   16 or -7 to + 7.        |
+| Byte          | 2^8   | -2^7 to -2^7   |   256 or -127 to +127.    |
+| Short         | 2^16  | -2^15 to -2^15 |65,536 or -32767 to + 32767|
+| Integer       | 2^32  | -2^31 to -2^31 |                           |
+| Long          | 2^64  | -2^63 to -2^63 |                           |
+| Float         | 2^128 |-2^127 to -2^127|                           |
+| Double        | 2^256 |-2^255 to -2^255|                           |
+* Bit Manipulation
+** AND(&): `0010 & 0100 = 0000`
+** OR(|): `0011 | 0101 = 0111`
+** XOR(^): `0011 ^ 0101 = 0110`
+** NOT(~): `~0010 = 1101'
+** Left Shift(<<): `0010<<1 = 0100; 2 << 1 = 4`
+** Right Shift(>>): `0100>>1 = 0010; 4 >> 1 = 2`
+
+
 ### Arrays
-* A linear collection of data values that are accessible at numbered indices, starting at 0. 
+* A linear collection of data values accessible at numbered indices, starting at 0. 
 * They are of two types dynamic(python, js, and ArrayList in Java) and static(Array of fixed length).
 * Dynamic array implementation is amortized to achieve constant time insertion at the end. Resizing factor varies but it is 2 in Java. 
 * Efficient for constant time look up at given index and beginning and at the end.
@@ -64,7 +84,7 @@
 ### Strings
 * Strings are generally stored as an array of integers mapping each character to its ASCII value.
 * String concatenation is O(n^2) operation as a new String is built by copying over the old string and adding a new string. Use StringBuilder. 
-* In most languages Strings are immutable.   
+* In most languages, Strings are immutable.   
 * Casting a character to int will give its ASCII value. And these values can be subtracted or added to create a limited array of characters for counting and manipulation. 
   - int asciiA = 'A';
   - int[] lowerCaseLetters = new int[26]; lowerCaseLetter[char* -'a']++; // Results in char - 97 (a) which will be the location of char.
@@ -88,6 +108,6 @@
 ### Traversals
 ### Bit Manipulation
 ### Logic and Math
-### Recurtion
+### Recursion
 ### Dynamic Programming 
 
