@@ -85,6 +85,7 @@
 * String concatenation is O(n^2) operation as a new String is built by copying over the old string and adding a new string. Use StringBuilder. 
 * In most languages, Strings are immutable.   
 * Casting a character to int will give its ASCII value. And these values can be subtracted or added to create a limited array of characters for counting and manipulation. 
+* In C++, Strings can be manipulated in other recent languages, they are literals in String Pool. 
   - int asciiA = 'A';
   - int[] lowerCaseLetters = new int[26]; lowerCaseLetter[char* -'a']++; // Results in char - 97 (a) which will be the location of char.
   - There are a total of 128 characters that can constitute a String.
@@ -113,7 +114,14 @@
 
 
 ### Stacks
+* Last in, First Out
+* Push, Pop, Peek, and Search useful in Depth First Search (Inorder, preorder, postorder).
+
 ### Queues
+* Fast in, First Out
+* enqueue, dequeue, Peek, and Search are useful in Breadth First Search. (Level Order).
+
+* in dequeues insertion and deletion can be done on both ends. 
 ### Trees
 * Binary Tree:
   - Each node has at most two children: left and right.
