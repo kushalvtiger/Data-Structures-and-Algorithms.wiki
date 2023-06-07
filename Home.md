@@ -120,9 +120,14 @@
 ### Queues
 * Fast in, First Out
 * enqueue, dequeue, Peek, and Search are useful in Breadth First Search. (Level Order).
+* In dequeues, insertion and deletion can be done on both ends. 
 
-* in dequeues insertion and deletion can be done on both ends. 
-### Trees
+### Graphs
+* Trees: 
+  - K-ary tree, Complete Tree, Perfect Tree, Blalnces and Unbalanced Trees, Full Tree. 
+* Graphs
+  - Graph Cycle, Acyclic Graph, Cyclic Graph, Directed Graph, Undirected Graph, Connected Graph (Strongly and Weakly). 
+  - Can be represented using Adjacency Matrix or Adjacency List. 
 * Binary Tree:
   - Each node has at most two children: left and right.
   - The left child is smaller or equal in value, and the right child is greater.
@@ -151,9 +156,11 @@
 * Quadtree:
   - A tree structure commonly used for spatial partitioning of two-dimensional space.
   - It recursively divides space into quadrants, allowing efficient search and retrieval of objects in the spatial domain.
-### Heaps
-### Tries
-### Graphs
+
+### Tables
+* HashTables
+* Dictionary
+
 ### Collections
 * List
   - ArrayList: Implements the List interface using a dynamic array.
