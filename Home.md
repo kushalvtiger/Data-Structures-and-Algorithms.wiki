@@ -115,11 +115,55 @@
 ### Stacks
 ### Queues
 ### Trees
+* Binary Tree:
+  - Each node has at most two children: left and right.
+  - The left child is smaller or equal in value, and the right child is greater.
+  - It can efficiently search, sort, and organize hierarchical data.
+* Binary Search Tree (BST):
+  - A binary tree where the value of each node is more significant than all values in its left subtree and smaller than all values in its right subtree.
+  - It allows for efficient search, insertion, and deletion operations.
+* AVL Tree:
+  - A self-balancing binary search tree where the heights of the left and right subtrees differ by at most one.
+  - It maintains balance during insertions and deletions, ensuring efficient operations.
+* Red-Black Tree:
+  - A self-balancing binary search tree with additional color attributes for each node.
+  - It ensures balanced height and guarantees efficient operations.
+* B-Tree:
+  - A self-balancing tree that maintains sorted data optimized for disk access.
+  - It is commonly used in databases and file systems to efficiently store large amounts of data.
+* Heap:
+  - A binary tree where each node satisfies the heap property (either min-heap or max-heap).
+  - It efficiently finds the minimum or maximum element in constant time or performs heap-based sorting algorithms.
+* Trie (Prefix Tree):
+  - A tree-like structure often used for efficient string searching and prefix matching.
+  - It stores words or keys by using each character as a node and links them to form words or keys.
+* Segment Tree:
+  - A specialized tree structure used for efficient range query operations on an array or sequence.
+  - It allows for quick computations of aggregations like sum, minimum, maximum, etc., over specific ranges.
+* Quadtree:
+  - A tree structure commonly used for spatial partitioning of two-dimensional space.
+  - It recursively divides space into quadrants, allowing efficient search and retrieval of objects in the spatial domain.
 ### Heaps
 ### Tries
 ### Graphs
 ### Collections
-
+* List
+  - ArrayList: Implements the List interface using a dynamic array.
+  - LinkedList: Implements the List and Queue interfaces using a doubly-linked list.
+* Set
+  - HashSet: Implements the Set interface using a hash table.
+  - TreeSet: Implements the Set interface using a self-balancing binary search tree.
+* Stack
+* Queue
+  - PriorityQueue: Implements the Queue interface using a priority heap.
+* Dqueue
+* Map
+  - HashMap: Implements the Map interface using a hash table.
+  - TreeMap: Implements the Map interface using a self-balancing binary search tree.
+  - LinkedHashMap: Implements the Map interface using a hash table with linked list entries to maintain order.
+* Utilities
+ - Python: Lists, Sets, Tuples, Dictionaries, Strings, Collections
+ - Java: Collections, Arrays
 ## Algorithms
 ### Searching
 ### Sorting
